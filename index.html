@@ -4,81 +4,55 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Temirlan Altay — Software Engineer &amp; Builder</title>
-  <meta name="description" content="Temirlan Altay — Software Engineering undergraduate at Vilnius University. Frontend (React, Vue, TypeScript), Python automation, and Rust.">
+  <title>Temirlan Altay — Software Engineering Student</title>
+  <meta name="description" content="Temirlan Altay — 3rd-year Software Engineering student at Vilnius University. Building web apps, APIs, and automation tools with TypeScript, React, React Native, PHP, and Python.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111113'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%2327272a' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='26' fill='%23f4f4f5'%3ETA%3C/text%3E%3C/svg%3E">
+  <meta property="og:title" content="Temirlan Altay — Software Engineering Student">
+  <meta property="og:description" content="3rd-year Software Engineering student at Vilnius University. Building web apps, APIs, and automation tools. Available on-site in Kaunas starting Feb 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://temirlankz.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Temirlan Altay — Software Engineering Student">
+  <meta name="twitter:description" content="3rd-year Software Engineering student at Vilnius University. TypeScript, React, React Native, PHP, Node.js, and Python.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-light: #fafafa;
-      --bg-dark: #07090e;
-      --surface-light: rgba(255, 255, 255, 0.82);
-      --surface-dark: rgba(15, 20, 32, 0.78);
-      --surface-solid-light: #ffffff;
-      --surface-solid-dark: #0e131f;
-      --text-light: #090d16;
-      --text-dark: #f1f5f9;
-      --muted-light: #525d73;
-      --muted-dark: #8e9bb0;
-      --border-light: rgba(15, 23, 42, 0.09);
-      --border-dark: rgba(255, 255, 255, 0.08);
-      --accent-light: #2563eb;
-      --accent-dark: #60a5fa;
-      --accent-2-light: #7c3aed;
-      --accent-2-dark: #a78bfa;
-      --glow-light: rgba(37, 99, 235, 0.12);
-      --glow-dark: rgba(96, 165, 250, 0.16);
-      --grid-light: rgba(15, 23, 42, 0.04);
-      --grid-dark: rgba(255, 255, 255, 0.035);
-
-      --bg: var(--bg-light);
-      --surface: var(--surface-light);
-      --surface-solid: var(--surface-solid-light);
-      --text: var(--text-light);
-      --muted: var(--muted-light);
-      --border: var(--border-light);
-      --accent: var(--accent-light);
-      --accent-2: var(--accent-2-light);
-      --glow: var(--glow-light);
-      --grid: var(--grid-light);
-
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --surface-subtle: #f4f4f5;
+      --text: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #2563eb;
+      --accent-text: #ffffff;
       color-scheme: light dark;
-      accent-color: var(--accent);
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: var(--bg-dark);
-        --surface: var(--surface-dark);
-        --surface-solid: var(--surface-solid-dark);
-        --text: var(--text-dark);
-        --muted: var(--muted-dark);
-        --border: var(--border-dark);
-        --accent: var(--accent-dark);
-        --accent-2: var(--accent-2-dark);
-        --glow: var(--glow-dark);
-        --grid: var(--grid-dark);
+        --bg: #111113;
+        --surface: #18181b;
+        --surface-subtle: #202024;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #3b82f6;
+        --accent-text: #ffffff;
       }
     }
 
-    @supports (color: light-dark(white, black)) {
-      :root {
-        --bg: light-dark(var(--bg-light), var(--bg-dark));
-        --surface: light-dark(var(--surface-light), var(--surface-dark));
-        --surface-solid: light-dark(var(--surface-solid-light), var(--surface-solid-dark));
-        --text: light-dark(var(--text-light), var(--text-dark));
-        --muted: light-dark(var(--muted-light), var(--muted-dark));
-        --border: light-dark(var(--border-light), var(--border-dark));
-        --accent: light-dark(var(--accent-light), var(--accent-dark));
-        --accent-2: light-dark(var(--accent-2-light), var(--accent-2-dark));
-        --glow: light-dark(var(--glow-light), var(--glow-dark));
-        --grid: light-dark(var(--grid-light), var(--grid-dark));
-      }
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
 
     html {
       scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
 
     body {
@@ -87,15 +61,10 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      min-height: 100dvh;
-      background-image:
-        radial-gradient(ellipse 80% 50% at 50% -10%, var(--glow), transparent 70%),
-        linear-gradient(to right, var(--grid) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-      background-size: 100% 100%, 40px 40px, 40px 40px;
+      -webkit-font-smoothing: antialiased;
     }
 
-    h1, h2, h3, p, ul, pre {
+    h1, h2, h3, p, ul {
       margin-block: 0;
     }
 
@@ -105,51 +74,46 @@
     }
 
     .container {
-      max-width: 1080px;
+      max-width: 920px;
       margin-inline: auto;
       padding-inline: 24px;
     }
 
-    /* Floating Glass Nav */
+    /* Top Bar */
     header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg);
       position: sticky;
-      top: 14px;
+      top: 0;
       z-index: 20;
-      padding-inline: 16px;
     }
 
-    .nav-pill {
-      max-width: 1048px;
+    .nav-bar {
+      max-width: 920px;
       margin-inline: auto;
+      padding: 14px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 10px 18px;
-      background-color: var(--surface);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
     }
 
     .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 700;
-      font-size: 0.98rem;
-      letter-spacing: -0.02em;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 500;
+      font-size: 0.92rem;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
-    .brand-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 10px #10b981;
+    nav {
+      min-width: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    nav::-webkit-scrollbar {
+      display: none;
     }
 
     nav ul {
@@ -157,14 +121,15 @@
       padding: 0;
       display: flex;
       align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
+      gap: 20px;
+      flex-wrap: nowrap;
     }
 
     nav a {
       font-size: 0.88rem;
       font-weight: 500;
       color: var(--muted);
+      white-space: nowrap;
       transition: color 0.15s ease;
     }
 
@@ -172,73 +137,31 @@
       color: var(--text);
     }
 
-    /* Hero Bento */
+    /* Hero */
     .hero {
-      padding-block: 56px 32px;
-      display: grid;
-      grid-template-columns: 1.35fr 0.95fr;
-      gap: 20px;
-      align-items: stretch;
+      padding-block: 64px 44px;
+      border-bottom: 1px solid var(--border);
     }
 
-    .hero-main {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .status-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      width: fit-content;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background-color: var(--surface);
-      border: 1px solid var(--border);
+    .hero-meta {
       font-family: "JetBrains Mono", monospace;
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       color: var(--muted);
-      margin-bottom: 18px;
-    }
-
-    .pulse {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #10b981;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(1.25); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .pulse { animation: none; }
-      html { scroll-behavior: auto; }
+      margin-bottom: 14px;
     }
 
     h1 {
-      font-family: "Space Grotesk", "Inter", sans-serif;
-      font-size: clamp(2.2rem, 4.4vw, 3.3rem);
-      line-height: 1.08;
-      letter-spacing: -0.035em;
-      margin-bottom: 16px;
-    }
-
-    .gradient-text {
-      background: linear-gradient(120deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
     }
 
     .hero-desc {
-      font-size: 1.02rem;
+      font-size: 1.04rem;
       color: var(--muted);
-      max-width: 56ch;
+      max-width: 62ch;
       margin-bottom: 24px;
     }
 
@@ -251,84 +174,42 @@
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.9rem;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 500;
+      font-size: 0.88rem;
       border: 1px solid var(--border);
-      background-color: var(--surface-solid);
+      background-color: var(--surface);
       color: var(--text);
       cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
     .btn:hover {
-      transform: translateY(-1px);
-      border-color: var(--accent);
+      border-color: var(--text);
     }
 
     .btn.primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #ffffff;
-      border-color: transparent;
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
     }
 
-    /* Terminal Card in Hero */
-    .terminal-card {
-      background: #0b0f19;
-      color: #e2e8f0;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 16px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+    .btn.primary:hover {
+      opacity: 0.92;
+      border-color: var(--accent);
     }
 
-    .terminal-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 14px;
-      background: rgba(255, 255, 255, 0.04);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.75rem;
-      color: #94a3b8;
-    }
-
-    .dots {
-      display: flex;
-      gap: 6px;
-    }
-
-    .dots span {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #334155;
-    }
-
-    .dots span:nth-child(1) { background: #ef4444; }
-    .dots span:nth-child(2) { background: #f59e0b; }
-    .dots span:nth-child(3) { background: #10b981; }
-
-    .terminal-body {
-      padding: 16px 18px;
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.8rem;
-      line-height: 1.65;
-      overflow-x: auto;
-    }
-
-    .t-key { color: #60a5fa; }
-    .t-str { color: #34d399; }
-    .t-muted { color: #64748b; }
-
-    /* Section Headings */
+    /* Sections */
     section {
-      padding-block: 36px;
+      padding-block: 44px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
     }
 
     .section-head {
@@ -337,110 +218,79 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     h2 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.5rem;
+      font-size: 1.25rem;
+      font-weight: 600;
       letter-spacing: -0.02em;
     }
 
     .filter-group {
       display: inline-flex;
+      flex-wrap: wrap;
       gap: 6px;
-      padding: 4px;
-      border-radius: 999px;
-      background-color: var(--surface);
-      border: 1px solid var(--border);
     }
 
     .filter-btn {
-      border: none;
-      background: transparent;
+      border: 1px solid var(--border);
+      background: var(--surface);
       color: var(--muted);
       font-family: inherit;
       font-size: 0.8rem;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 999px;
+      font-weight: 500;
+      padding: 4px 11px;
+      border-radius: 6px;
       cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text);
     }
 
     .filter-btn.active {
-      background-color: var(--accent);
-      color: #ffffff;
+      background-color: var(--text);
+      border-color: var(--text);
+      color: var(--bg);
     }
 
-    /* Bento Grid */
-    .bento {
+    /* Projects Grid */
+    .projects-grid {
       display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 16px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
     }
 
-    .bento-card {
-      grid-column: span 6;
-      position: relative;
+    .card {
       background-color: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 22px;
+      border-radius: 10px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      transition: border-color 0.15s ease;
     }
 
-    .bento-card.wide {
-      grid-column: span 7;
+    .card:hover {
+      border-color: var(--muted);
     }
 
-    .bento-card.narrow {
-      grid-column: span 5;
-    }
-
-    .bento-card.third {
-      grid-column: span 4;
-    }
-
-    .bento-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-
-    .bento-card[hidden] {
+    .card[hidden] {
       display: none;
     }
 
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .card-kicker {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.74rem;
+    .card h3 {
+      font-size: 1.02rem;
       font-weight: 600;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .bento-card h3 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.15rem;
-      margin-top: 6px;
       margin-bottom: 6px;
     }
 
-    .bento-card p {
-      font-size: 0.91rem;
+    .card p {
+      font-size: 0.9rem;
       color: var(--muted);
     }
 
@@ -454,9 +304,9 @@
     .pill {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.74rem;
-      padding: 3px 9px;
-      border-radius: 6px;
-      background-color: var(--surface-solid);
+      padding: 2px 8px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
       border: 1px solid var(--border);
       color: var(--text);
     }
@@ -464,28 +314,40 @@
     .repo-link {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      font-size: 0.85rem;
-      font-weight: 600;
+      gap: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.8rem;
+      font-weight: 500;
       color: var(--accent);
+      width: fit-content;
     }
 
     .repo-link:hover {
       text-decoration: underline;
     }
 
-    /* Experience & Education Bento */
+    /* Stack Grid */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    /* Experience & Education */
     .exp-list {
       display: grid;
-      gap: 12px;
+      gap: 0;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
     }
 
     .exp-row {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 12px;
-      padding-bottom: 12px;
+      gap: 16px;
+      padding: 18px 20px;
     }
 
     .exp-row:not(:last-child) {
@@ -493,8 +355,9 @@
     }
 
     .exp-row h3 {
-      font-size: 0.98rem;
-      margin-bottom: 2px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      margin-bottom: 3px;
     }
 
     .exp-row p {
@@ -504,22 +367,19 @@
 
     .date-tag {
       font-family: "JetBrains Mono", monospace;
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       color: var(--muted);
       white-space: nowrap;
-      padding: 3px 9px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background-color: var(--surface-solid);
+      flex-shrink: 0;
+      padding-top: 2px;
     }
 
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding-block: 28px 40px;
-      margin-top: 24px;
+      padding-block: 26px 36px;
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     .footer-inner {
@@ -532,38 +392,58 @@
 
     .footer-links {
       display: flex;
+      flex-wrap: wrap;
       gap: 16px;
-      font-weight: 600;
+      font-weight: 500;
     }
 
     .footer-links a:hover {
-      color: var(--accent);
+      color: var(--text);
     }
 
-    @media (max-width: 820px) {
-      .hero {
+    @media (max-width: 760px) {
+      .projects-grid,
+      .stack-grid {
         grid-template-columns: 1fr;
-        padding-top: 32px;
       }
-      .bento-card,
-      .bento-card.wide,
-      .bento-card.narrow,
-      .bento-card.third {
-        grid-column: span 12;
+    }
+
+    @media (max-width: 540px) {
+      .container {
+        padding-inline: 16px;
+      }
+      .nav-bar {
+        padding: 12px 14px;
+        gap: 8px;
+      }
+      .brand {
+        font-size: 0.82rem;
       }
       nav ul {
-        gap: 12px;
+        gap: 10px;
+      }
+      nav a {
+        font-size: 0.76rem;
+      }
+      .hero {
+        padding-block: 40px 32px;
+      }
+      section {
+        padding-block: 32px;
+      }
+      .exp-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 16px;
       }
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="nav-pill">
-      <a class="brand" href="#">
-        <span class="brand-dot" aria-hidden="true"></span>
-        temirlan.dev
-      </a>
+    <div class="nav-bar">
+      <a class="brand" href="#">temirlan.dev</a>
       <nav aria-label="Primary">
         <ul>
           <li><a href="#projects">Projects</a></li>
@@ -577,104 +457,50 @@
 
   <main class="container">
     <section class="hero">
-      <div class="hero-main">
-        <div class="status-chip">
-          <span class="pulse" aria-hidden="true"></span>
-          Available for Remote / Hybrid Internships
-        </div>
-        <h1>Building <span class="gradient-text">fast web apps</span>, Python bots &amp; systems tools.</h1>
-        <p class="hero-desc">
-          I'm Temirlan Altay — a Software Engineering undergraduate at Vilnius University (&Scaron;iauliai Academy). I ship responsive interfaces in React &amp; Vue, automate workflows in Python, and write low-level tooling in Rust.
-        </p>
-        <div class="cta-row">
-          <a class="btn primary" href="mailto:altaytemirlanz@gmail.com">Get in touch</a>
-          <button class="btn" type="button" id="copy-email-btn">Copy email</button>
-          <a class="btn" href="https://github.com/Temirlankz" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-          <a class="btn" href="https://www.linkedin.com/in/temirlan-altay/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
-        </div>
+      <p class="hero-meta">Šiauliai / Kaunas, Lithuania &middot; On-site or Hybrid</p>
+      <h1>Temirlan Altay</h1>
+      <p class="hero-desc">
+        3rd-year Software Engineering student at Vilnius University. Building web apps, APIs, and automation tools. Available on-site in Kaunas starting Feb 2027.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:altaytemirlanz@gmail.com">Email</a>
+        <button class="btn" type="button" id="copy-email-btn">Copy email</button>
+        <a class="btn" href="https://github.com/Temirlankz" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        <a class="btn" href="https://www.linkedin.com/in/temirlan-altay/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        <a class="btn" href="Temirlan_Altay_CV_Eneba.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
       </div>
-
-      <aside class="terminal-card" aria-label="Developer profile summary">
-        <div class="terminal-top">
-          <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
-          <span>profile.json</span>
-        </div>
-        <pre class="terminal-body"><code>{
-  <span class="t-key">"name"</span>: <span class="t-str">"Temirlan Altay"</span>,
-  <span class="t-key">"location"</span>: <span class="t-str">"Šiauliai, Lithuania (EET)"</span>,
-  <span class="t-key">"degree"</span>: <span class="t-str">"B.Sc. Software Engineering '28"</span>,
-  <span class="t-key">"focus"</span>: [
-    <span class="t-str">"Frontend (React, Vue, TS)"</span>,
-    <span class="t-str">"Python Automation &amp; Bots"</span>,
-    <span class="t-str">"Rust Systems"</span>
-  ],
-  <span class="t-key">"languages"</span>: [<span class="t-str">"EN (C1+)"</span>, <span class="t-str">"RU"</span>, <span class="t-str">"KZ"</span>]
-}</code></pre>
-      </aside>
     </section>
 
     <section id="projects">
       <div class="section-head">
-        <h2>Selected Work</h2>
+        <h2>Projects</h2>
         <div class="filter-group" role="group" aria-label="Filter projects by technology">
           <button class="filter-btn active" type="button" data-filter="all">All</button>
           <button class="filter-btn" type="button" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" type="button" data-filter="php">PHP</button>
+          <button class="filter-btn" type="button" data-filter="mobile">Mobile</button>
           <button class="filter-btn" type="button" data-filter="python">Python</button>
-          <button class="filter-btn" type="button" data-filter="rust">Rust</button>
         </div>
       </div>
 
-      <div class="bento">
-        <article class="bento-card wide" data-category="python">
+      <div class="projects-grid">
+        <article class="card" data-category="frontend">
           <div>
-            <div class="card-top">
-              <span class="card-kicker">Python &bull; Automation</span>
-            </div>
-            <h3>Telegram Translator Bot</h3>
-            <p>End-to-end Telegram bot built in Python that handles user commands, detects target languages, and translates messages seamlessly via external translation APIs.</p>
-            <div class="pills">
-              <span class="pill">Python</span>
-              <span class="pill">Telegram Bot API</span>
-              <span class="pill">REST APIs</span>
-            </div>
-          </div>
-          <span class="card-kicker" style="color: var(--muted);">Personal Project</span>
-        </article>
-
-        <article class="bento-card narrow" data-category="rust">
-          <div>
-            <div class="card-top">
-              <span class="card-kicker">Rust &bull; Systems</span>
-            </div>
-            <h3>Custom Lexical Tokenizer</h3>
-            <p>Implemented a lexical analyzer in Rust from scratch to scan raw source input into structured token streams with clean state transitions.</p>
-            <div class="pills">
-              <span class="pill">Rust</span>
-              <span class="pill">Lexer</span>
-              <span class="pill">Parsing</span>
-            </div>
-          </div>
-          <span class="card-kicker" style="color: var(--muted);">Systems Coursework</span>
-        </article>
-
-        <article class="bento-card third" data-category="frontend">
-          <div>
-            <span class="card-kicker">Vue.js &bull; API</span>
             <h3>E-Commerce Storefront</h3>
-            <p>Dynamic storefront fetching, filtering, and rendering live product catalogs from the DummyJSON REST API.</p>
+            <p>Product catalog storefront that fetches, filters, and renders live items from the DummyJSON REST API.</p>
             <div class="pills">
               <span class="pill">Vue.js</span>
               <span class="pill">JavaScript</span>
+              <span class="pill">REST APIs</span>
             </div>
           </div>
           <a class="repo-link" href="https://github.com/Temirlankz/Project_vue" target="_blank" rel="noopener noreferrer">Temirlankz/Project_vue &#8599;</a>
         </article>
 
-        <article class="bento-card third" data-category="frontend">
+        <article class="card" data-category="frontend">
           <div>
-            <span class="card-kicker">Angular &bull; NgRx</span>
             <h3>Todo SPA &amp; Auth</h3>
-            <p>Single Page Application with full CRUD workflows, authentication, and centralized NgRx state management.</p>
+            <p>Single-page application with CRUD task management, authentication, and centralized NgRx state.</p>
             <div class="pills">
               <span class="pill">Angular</span>
               <span class="pill">TypeScript</span>
@@ -684,14 +510,52 @@
           <a class="repo-link" href="https://github.com/Temirlankz/Angular_Exam" target="_blank" rel="noopener noreferrer">Temirlankz/Angular_Exam &#8599;</a>
         </article>
 
-        <article class="bento-card third" data-category="frontend">
+        <article class="card" data-category="php">
           <div>
-            <span class="card-kicker">React &bull; Web UI</span>
-            <h3>Multi-Page Web Shop</h3>
-            <p>Responsive storefronts featuring client-side auth, persistent shopping cart logic, and live API rendering.</p>
+            <h3>PHP Web Dashboard &amp; Auth Modules</h3>
+            <p>Object-oriented PHP web application with a user dashboard, authentication flows, and a password generator.</p>
             <div class="pills">
-              <span class="pill">React</span>
-              <span class="pill">HTML5 / CSS3</span>
+              <span class="pill">PHP</span>
+              <span class="pill">OOP</span>
+              <span class="pill">HTML / CSS</span>
+            </div>
+          </div>
+          <a class="repo-link" href="https://github.com/Temirlankz/PHP-project" target="_blank" rel="noopener noreferrer">Temirlankz/PHP-project &#8599;</a>
+        </article>
+
+        <article class="card" data-category="mobile">
+          <div>
+            <h3>Cross-Platform Mobile App</h3>
+            <p>Cross-platform mobile components and screen navigation built with React Native and JavaScript.</p>
+            <div class="pills">
+              <span class="pill">React Native</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+          <a class="repo-link" href="https://github.com/Temirlankz/ReactNative" target="_blank" rel="noopener noreferrer">Temirlankz/ReactNative &#8599;</a>
+        </article>
+
+        <article class="card" data-category="python">
+          <div>
+            <h3>Telegram Translator Bot</h3>
+            <p>Python bot using the Telegram Bot API to handle commands, validate input, and translate messages via external APIs.</p>
+            <div class="pills">
+              <span class="pill">Python</span>
+              <span class="pill">Telegram Bot API</span>
+              <span class="pill">REST APIs</span>
+            </div>
+          </div>
+          <a class="repo-link" href="https://github.com/Temirlankz/pybot" target="_blank" rel="noopener noreferrer">Temirlankz/pybot &#8599;</a>
+        </article>
+
+        <article class="card" data-category="frontend">
+          <div>
+            <h3>Multi-Page Web Shop</h3>
+            <p>Responsive multi-page storefront with client-side authentication, persistent cart state, and API data rendering.</p>
+            <div class="pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">Vanilla JS</span>
             </div>
           </div>
           <a class="repo-link" href="https://github.com/Temirlankz/web_project" target="_blank" rel="noopener noreferrer">Temirlankz/web_project &#8599;</a>
@@ -701,52 +565,48 @@
 
     <section id="stack">
       <div class="section-head">
-        <h2>Stack &amp; Capabilities</h2>
+        <h2>Technical Stack</h2>
       </div>
-      <div class="bento">
-        <div class="bento-card third">
+      <div class="stack-grid">
+        <div class="card">
           <div>
-            <span class="card-kicker">01 &bull; Interface</span>
-            <h3>Frontend</h3>
+            <h3>Frontend &amp; Mobile</h3>
             <p>Responsive layouts, component architecture, state management, and browser debugging.</p>
             <div class="pills">
-              <span class="pill">HTML5</span>
-              <span class="pill">CSS3</span>
-              <span class="pill">JavaScript</span>
               <span class="pill">TypeScript</span>
+              <span class="pill">JavaScript</span>
               <span class="pill">React</span>
+              <span class="pill">React Native</span>
               <span class="pill">Vue.js</span>
               <span class="pill">Angular</span>
-              <span class="pill">React Native</span>
+              <span class="pill">HTML5 / CSS3</span>
             </div>
           </div>
         </div>
 
-        <div class="bento-card third">
+        <div class="card">
           <div>
-            <span class="card-kicker">02 &bull; Logic &amp; Data</span>
-            <h3>Python &amp; Systems</h3>
-            <p>Automation scripts, Telegram bots, REST API integrations, and foundational systems code.</p>
+            <h3>Backend &amp; Scripting</h3>
+            <p>Server-side OOP modules, automation scripts, SQL queries, and REST API integrations.</p>
             <div class="pills">
+              <span class="pill">PHP</span>
               <span class="pill">Python</span>
               <span class="pill">Node.js</span>
-              <span class="pill">Rust</span>
-              <span class="pill">PHP</span>
               <span class="pill">SQL</span>
               <span class="pill">REST APIs</span>
             </div>
           </div>
         </div>
 
-        <div class="bento-card third">
+        <div class="card">
           <div>
-            <span class="card-kicker">03 &bull; Workflow</span>
-            <h3>Tooling &amp; AI</h3>
-            <p>Version control, rapid prototyping, and AI-assisted development with manual code review.</p>
+            <h3>Workflow &amp; Quality</h3>
+            <p>Version control, AI-assisted coding with manual code review, and input validation.</p>
             <div class="pills">
               <span class="pill">Git &amp; GitHub</span>
               <span class="pill">Chrome DevTools</span>
               <span class="pill">AI Dev Tools</span>
+              <span class="pill">Testing &amp; Verification</span>
             </div>
           </div>
         </div>
@@ -757,33 +617,29 @@
       <div class="section-head">
         <h2>Experience &amp; Education</h2>
       </div>
-      <div class="bento">
-        <div class="bento-card" style="grid-column: span 12;">
-          <div class="exp-list">
-            <div class="exp-row">
-              <div>
-                <h3>Freelance Web Developer &mdash; Remote</h3>
-                <p>Built responsive landing pages and interactive frontend components, integrated third-party REST APIs, and delivered cross-browser tested code on short timelines.</p>
-              </div>
-              <span class="date-tag">Jun 2023 &ndash; Aug 2023</span>
-            </div>
-
-            <div class="exp-row">
-              <div>
-                <h3>Vilnius University &mdash; &Scaron;iauliai Academy</h3>
-                <p>B.Sc. in Software Engineering &bull; &Scaron;iauliai, Lithuania</p>
-              </div>
-              <span class="date-tag">2024 &ndash; 2028</span>
-            </div>
-
-            <div class="exp-row">
-              <div>
-                <h3>IT Step Academy</h3>
-                <p>Front-end Development Program (HTML/CSS, JavaScript, React, Vue, Angular)</p>
-              </div>
-              <span class="date-tag">2022 &ndash; 2024</span>
-            </div>
+      <div class="exp-list">
+        <div class="exp-row">
+          <div>
+            <h3>Freelance Web Developer &mdash; Remote</h3>
+            <p>Built responsive landing pages and interactive frontend components, integrated third-party REST APIs, and tested across browsers.</p>
           </div>
+          <span class="date-tag">Jun 2023 &ndash; Aug 2023</span>
+        </div>
+
+        <div class="exp-row">
+          <div>
+            <h3>Vilnius University &mdash; &Scaron;iauliai Academy</h3>
+            <p>B.Sc. in Software Engineering &bull; &Scaron;iauliai, Lithuania</p>
+          </div>
+          <span class="date-tag">2024 &ndash; 2028</span>
+        </div>
+
+        <div class="exp-row">
+          <div>
+            <h3>IT Step Academy</h3>
+            <p>Front-end Development Program (HTML/CSS, JavaScript, React, Vue, Angular)</p>
+          </div>
+          <span class="date-tag">2022 &ndash; 2024</span>
         </div>
       </div>
     </section>
@@ -791,7 +647,7 @@
 
   <footer id="contact">
     <div class="container footer-inner">
-      <span>&copy; 2026 Temirlan Altay &middot; Built for speed &amp; clarity</span>
+      <span>&copy; 2026 Temirlan Altay &middot; Languages: EN (C1+), RU, KZ</span>
       <div class="footer-links">
         <a href="mailto:altaytemirlanz@gmail.com">altaytemirlanz@gmail.com</a>
         <a href="https://github.com/Temirlankz" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -802,7 +658,7 @@
 
   <script>
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('#projects .bento-card');
+    const projectCards = document.querySelectorAll('#projects .card');
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
